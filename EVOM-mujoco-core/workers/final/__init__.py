@@ -1,1 +1,0 @@
-"""Full elite-evaluation workers."""

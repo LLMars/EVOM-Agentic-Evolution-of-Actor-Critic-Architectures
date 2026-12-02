@@ -1,1 +1,0 @@
-"""Training worker entry points."""
